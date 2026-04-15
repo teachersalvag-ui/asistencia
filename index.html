@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Asistencia 1003</title>
+  
+  <!-- Google Fonts: Poppins for a modern, friendly look -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Phosphor Icons (Modern & Clean) -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Header -->
+    <header class="glass-header">
+      <div class="header-content">
+        <h1>Asistencia 1003</h1>
+        <p id="current-date-display" class="subtitle">Cargando fecha...</p>
+      </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main id="main-view" class="view-container">
+      <!-- Loading State -->
+      <div class="loader-container">
+        <div class="spinner"></div>
+        <p>Conectando con Google Sheets...</p>
+      </div>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav glass-nav">
+      <button class="nav-btn" data-view="registro">
+        <i class="ph ph-check-square-offset"></i>
+        <span>Registro</span>
+      </button>
+      <button class="nav-btn active" data-view="individual">
+        <i class="ph ph-user-list"></i>
+        <span>Individual</span>
+      </button>
+      <button class="nav-btn" data-view="general">
+        <i class="ph ph-chart-bar"></i>
+        <span>General</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Notification Toast -->
+  <div id="toast" class="toast hidden">
+    <i id="toast-icon" class="ph ph-info"></i>
+    <span id="toast-message">Mensaje</span>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
